@@ -1,0 +1,66 @@
+# Unity generated folders
+Library/
+Temp/
+Logs/
+obj/
+Build/
+Builds/
+UserSettings/
+
+# Unity auto-generated VS/Rider project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files are only excluded from folders
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# JetBrains Rider
+.idea/
+*.rider.unity
+*.iml
+
+# Visual Studio
+.vs/
+*.vscodeextensions
+
+# VS Code (keep workspace settings if desired)
+.vscode/
+
+# Crashlytics
+crashlytics-build.properties
+crashlytics.properties
+
+# Builds
+*.apk
+*.aab
+*.ipa
+*.unitypackage
+*.app
+
+# Backups
+*~
+*.bak

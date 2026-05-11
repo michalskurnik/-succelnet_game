@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "unity": {
+      "command": "npx",
+      "args": ["-y", "unity-mcp-cli@latest"]
+    },
+    "ai-game-developer": {
+      "type": "http",
+      "url": "https://ai-game.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer j5dRfXgsKWWAR8NY2DMt1sJfXezmfgGeyvnQUGsvsOs"
+      }
+    }
+  }
+}
